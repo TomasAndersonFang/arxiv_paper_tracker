@@ -87231,3 +87231,111 @@ This paper investigates how cost-saving cascades using cheap verifiers lead to s
 
 ---
 
+
+
+## ArXiv论文 - 最近7天 (截至 2026-12-04)
+
+### 软件工程 领域
+
+#### Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs
+**作者**: Erik Lindstrand, Michal Spano, Mariia Zabolotnia, Francisco Gomes de Oliveira Neto
+**类别**: cs.SE
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06203v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations
+**作者**: Pantazis Deligiannis, Rahee Ghosh Peshawaria, Gabriela Martinez Sanchez, Galen Hunt
+**类别**: cs.SE
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06202v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests
+**作者**: Zainb Maged Arafa Zahran, Fatma Yousuf Mohamed Abu Al Wafa, Wafaa Mohamed Elsayed Ahmed, Mostafa Mohamed Mostafa Mohamed Elsayed, Timofey Sanko, Yuan Tian
+**类别**: cs.AI, cs.CL, cs.SE
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06172v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?
+**作者**: Krishna Upadhyay, Daniel Liu, A. B. Siddique, Umar Farooq
+**类别**: cs.CR, cs.SE
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06106v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Not Affected, Says Who? An Empirical Study of the Transparency and Verifiability of Vulnerability Exploitability eXchange (VEX) Claims
+**作者**: Naveen Babu Narayanan Nair
+**类别**: cs.SE, cs.CR
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06042v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+### 安全领域 领域
+
+#### Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking
+**作者**: Cillian Vickers-Hayes, Hannah McAleese, Hazel Murray
+**类别**: cs.CR, cs.ET
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06234v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem
+**作者**: Alper Cakan, Dakshita Khurana, Kabir Tomer
+**类别**: quant-ph, cs.CR
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06198v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents
+**作者**: Tiancheng Zhu, Mingjie Chen, Mingxue Zhang, Tian Gao, Rui Yang, Yuxuan Xi, Chaohui Xu, Shifeng Peng, Shuang Huang, Junhua Liu, Cong Liu, Guoping Hu, Kui Ren
+**类别**: cs.CR, cs.AI
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06137v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs
+**作者**: Siddharth Jayashankar, Michael B. Sullivan, Simon Langowski, Wenting Zheng, Dimitrios Skarlatos, Christos Kozyrakis
+**类别**: cs.CR, cs.AR
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06132v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?
+**作者**: Krishna Upadhyay, Daniel Liu, A. B. Siddique, Umar Farooq
+**类别**: cs.CR, cs.SE
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06106v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
