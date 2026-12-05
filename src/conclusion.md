@@ -87339,3 +87339,111 @@ This paper investigates how cost-saving cascades using cheap verifiers lead to s
 
 ---
 
+
+
+## ArXiv论文 - 最近7天 (截至 2026-12-05)
+
+### 软件工程 领域
+
+#### Who Checks the Model Checkers: Hardened Testing of TLA+ Tools
+**作者**: Igor Konnov
+**类别**: cs.SE, cs.LO
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06013v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery
+**作者**: Deepak Kumar Jain
+**类别**: cs.SE, cs.AI
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.05996v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### RECOON - Research Environment for Cyber Offensive Operations on Networks
+**作者**: Rui Fernandes, Nuno Lopes, Joaquim Gonçalves, John Cosgrove
+**类别**: cs.CR, cs.SE
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.05992v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade
+**作者**: Faaz Khan Mohammad, Sanket Salvi
+**类别**: cs.SE, cs.CL, cs.HC
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.05991v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### TraceMetis: Towards Agent Comprehensibility
+**作者**: Zhao Zhang, Chao Peng, Peijie Dong, Laiheng Song, Guoqing Wang, Hande Dong, Qiang Lin, Yingfei Xiong
+**类别**: cs.AI, cs.HC, cs.SE
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.05953v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+### 安全领域 领域
+
+#### Improved quantum algorithm for factoring integers with Jacobi symbol
+**作者**: Priyanka Mukhopadhyay, Patrick Rall, Elisa B. Marty, Hari Krovi
+**类别**: quant-ph, cs.CR
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06046v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Compositional Symbolic Reasoning for Diffie--Hellman Group Operations
+**作者**: Eloise Christian, Lyx Huston, Tejas Gadwalkar, Arthur Azevedo de Amorim, Edward V. Zieglar
+**类别**: cs.CR
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06040v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### SoK: Mapping LLM Agent Guardrails Against Real-World Incidents
+**作者**: Yipu Dou
+**类别**: cs.CR
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06023v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### True Random Numbers as a Free By-Product of Routine DNA Sequencing
+**作者**: Puru Sharma, Gary Yipeng Goh, Bin Gao, Milica Djuric-Jovicic, Djordje Jevdjic
+**类别**: cs.IT, cs.CR, q-bio.BM, q-bio.GN
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06012v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### SPARQ: Post-Quantum Location-Attested Spectrum Access with Bilateral Privacy for Database-Driven Cognitive Radio Networks
+**作者**: Saleh Darzi, Gökcan Cantali, Dina Abdelhadi, Attila Altay Yavuz, Gürkan Gür
+**类别**: cs.CR
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.05999v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
