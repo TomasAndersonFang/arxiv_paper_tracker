@@ -87663,3 +87663,111 @@ This paper investigates how cost-saving cascades using cheap verifiers lead to s
 
 ---
 
+
+
+## ArXiv论文 - 最近7天 (截至 2026-12-08)
+
+### 软件工程 领域
+
+#### When Do Library Optimizations Speed Up Applications? A Historical Study with Retrobench
+**作者**: Amin Rezaei, Pouya Parsa
+**类别**: cs.PF, cs.SE
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.11692v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe
+**作者**: Ningzhi Tang, Runxiang Cheng, Alan Ross, Andrew Macvean, Tao Dong
+**类别**: cs.SE, cs.AI, cs.HC
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.11660v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Measuring Directed Documentation Structure with Normalized Magnetic Spectra
+**作者**: Rocker D'Antonio, Dimitrios Michael Manias
+**类别**: cs.SI, cs.IR, cs.SE
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.11515v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Can Area and Delay Feedback Improve Four-Run Logic Synthesis?
+**作者**: Zixin Jia, Chengzhu Zhang
+**类别**: cs.AR, cs.LG, cs.SE
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.11467v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Chat-First Data Analytics
+**作者**: Ulrich Matter
+**类别**: stat.CO, cs.HC, cs.SE, econ.EM
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.11415v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+### 安全领域 领域
+
+#### BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack
+**作者**: Md Nabi Newaz Khan, Yu Bi
+**类别**: cs.LG, cs.CR
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.11681v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Exact Prefix Counts and Conditional Collision Costs for 39-Step SHA-256
+**作者**: Sebastian R. Wain
+**类别**: cs.CR
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.11613v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026
+**作者**: Xavier Bellekens
+**类别**: cs.CR, cs.AI
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.11607v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Obfuscation as the Next Stage of Prompt Injections
+**作者**: Andrei Baroian, Jie Zhang, Avital Shafran, Florian Tramèr
+**类别**: cs.CR, cs.AI, cs.LG
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.11588v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference
+**作者**: Jianqiao Mo, Alhad Daftardar, Gaurav Kuwar, Benedikt Bünz, Brandon Reagen
+**类别**: cs.AR, cs.CR
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.11503v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
