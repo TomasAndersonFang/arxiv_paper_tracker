@@ -87555,3 +87555,111 @@ This paper investigates how cost-saving cascades using cheap verifiers lead to s
 
 ---
 
+
+
+## ArXiv论文 - 最近7天 (截至 2026-12-08)
+
+### 软件工程 领域
+
+#### Generate First, Fix Together: A Future for Open Source? Insights from Mining the Agentic Development of ArtCraft
+**作者**: Dominik Sobania, Martin Briesch
+**类别**: cs.SE
+**发布日期**: 2026-12-04
+**链接**: http://arxiv.org/abs/2612.07731v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models
+**作者**: Xuning He, Qingyuan Shi, Binghuan Wang, Yu Wu, Xue Jiang, Yihong Dong
+**类别**: cs.SE, cs.AI, cs.CL
+**发布日期**: 2026-12-04
+**链接**: http://arxiv.org/abs/2612.07680v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### DriftKaller: Drift-Aware PoC Migration to Downstream Linux Kernels
+**作者**: Kun Hu, Nan Yang, Yiheng Cao, Xin Hu, Fuhui Yang, Bihuan Chen, Susheng Wu, You Lu, Qicai Chen, Yiheng Huang, Zhuotong Zhou, Wenyun Zhao
+**类别**: cs.SE
+**发布日期**: 2026-12-04
+**链接**: http://arxiv.org/abs/2612.07666v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### "The Secret Is in the Sauce": Partitioning Agent Skills to Protect Core Logic
+**作者**: Qianli Wang, Huayong Wan, Yufei Ning, Junchao Wu, Boyang Ma, Lei Zhang, Biwei Yan, Yue Zhang
+**类别**: cs.CR, cs.SE
+**发布日期**: 2026-12-04
+**链接**: http://arxiv.org/abs/2612.07652v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents
+**作者**: Harshul Jain, Saurabh Yergattikar, Tanya Sah, Parv Khatri
+**类别**: cs.SE
+**发布日期**: 2026-12-04
+**链接**: http://arxiv.org/abs/2612.07624v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+### 安全领域 领域
+
+#### What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications
+**作者**: Ayush Daga, Laraib Asif, Sanchari Das
+**类别**: cs.CR
+**发布日期**: 2026-12-04
+**链接**: http://arxiv.org/abs/2612.07974v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### PANAME: An Open-Source Library for Evaluating the Privacy of AI Models
+**作者**: Raphaël Couronné, Nicolas Berkouk, Benoît Marion, Javier Rojas Balderrama, Aurélien Bellet, Antoine Boutet, Patrick Bordes, Tudor Cebere, Nicolas Charbonnier, Mathieu Dagréou, Thomas Darricau, Gohar Dashyan, Romain Darous, Gaspard Defréville, Cédric Eichler, Micha Gorelick, Corentin Larroche, Lucas Magnana, Hugo Mania, Mohamed Maouche, Hanene Brachemi Meftah, César Pichon, Tom Seimandi, Lucas Serrano
+**类别**: cs.CR, cs.AI, cs.LG
+**发布日期**: 2026-12-04
+**链接**: http://arxiv.org/abs/2612.07943v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Debiasing Functions of Multiple Private Statistics in Postprocessing
+**作者**: Elbert Du, Brian Finley, Grigory Franguridi
+**类别**: cs.CR
+**发布日期**: 2026-12-04
+**链接**: http://arxiv.org/abs/2612.07928v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Nonlocal Sampling Games and Classical Verification of Quantum Sampling
+**作者**: Alexander Kulpe, Giulio Malavolta, Simon Schmidt, Michael Walter
+**类别**: quant-ph, cs.CC, cs.CR
+**发布日期**: 2026-12-04
+**链接**: http://arxiv.org/abs/2612.07873v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents
+**作者**: Faouzi El Yagoubi, Alejandro Quintero, Ranwa Al Mallah
+**类别**: cs.CR, cs.AI, cs.CL, cs.LG
+**发布日期**: 2026-12-04
+**链接**: http://arxiv.org/abs/2612.07857v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
