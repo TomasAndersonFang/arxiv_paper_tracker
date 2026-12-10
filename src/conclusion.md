@@ -87771,3 +87771,111 @@ This paper investigates how cost-saving cascades using cheap verifiers lead to s
 
 ---
 
+
+
+## ArXiv论文 - 最近7天 (截至 2026-12-10)
+
+### 软件工程 领域
+
+#### Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics
+**作者**: Enric Cervera
+**类别**: cs.RO, cs.SE
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13548v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component Boundaries
+**作者**: Ryan Williams
+**类别**: cs.PL, cs.SE
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13498v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation
+**作者**: Arian Yavari, Christian Gagné, Jiayi Hong
+**类别**: cs.SE, cs.AI, cs.CL, cs.HC
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13330v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation
+**作者**: Chuan Xiao, Zhengbo Jiao, Yiming Cheng, Juanxi Tian, Weiwei Xu, Bingxiang He, Hongyu Xian, Zhikang Chen, Chenhang Cui, Rui Huang, Jiadong Hou, Zhiqian Li, Junming Liu, Tailai Chen, Yuxin Tang, Yanghao Zhou, Jiahao Ni, Yangfu Li, Yanhan Zhou, Chenyu Liu, Zijian Zhou, Kaijie Zhang, Weidong Tang, Xin Yan, Qinglong Wang, Tianle Pu, Lingxiao Jing, Bofan Zhu, Zifan Zhang, Tianyi Jiang, Baojie Wang, Haizhao Fan, Fushun Cui, Qinlei Xie, De Hua, Chenxu Zhang, Jianghan Shen, Haitian Li, Mingyu Luo, Shanyu Rong, Wanhua Li, Zhijiang Guo, Mouxiang Chen, Qi Wang, Jingyuan Zhang, Wei Wang, Bing Zhao
+**类别**: cs.SE
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13254v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization
+**作者**: Yicheng Tao, Jun Araki, Lukas Lange
+**类别**: cs.SE, cs.AI, cs.CL
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13150v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+### 安全领域 领域
+
+#### ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation
+**作者**: Zhijie Liu, Xinyou Huang, Linxi Jiang, Haotian Luo, Zhiqiang Lin
+**类别**: cs.CR
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13651v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2
+**作者**: Umair Mehmood Imam
+**类别**: cs.CL, cs.CR
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13614v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency
+**作者**: Gianluca De Stefano, Aleksei Stafeev, Prerak Mittal, Tim Recktenwald, Davide Bombelli, Andrea Lanzi, Giancarlo Pellegrino
+**类别**: cs.CR
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13578v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### PBKDF2 Inherits HMAC Key Collisions
+**作者**: Milan Broz
+**类别**: cs.CR
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13554v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC
+**作者**: Yiyi Wang, Xinming Xu, Zhao-Rui Peng, Xin-Rong Zhang
+**类别**: cs.CR
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13458v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
