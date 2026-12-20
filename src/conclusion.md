@@ -88959,3 +88959,111 @@ This paper investigates how cost-saving cascades using cheap verifiers lead to s
 
 ---
 
+
+
+## ArXiv论文 - 最近7天 (截至 2026-12-20)
+
+### 软件工程 领域
+
+#### History-Aware and Scope-Constrained Skill Evolution for Coding Agents
+**作者**: Xuyang Zheng, Zhonghao Jiang, Zhongxin Liu, Tao Jiang, Jianfeng Chen, Shuiguang Deng
+**类别**: cs.AI, cs.CL, cs.SE
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.28888v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents
+**作者**: Hengjie Zhu, Yongxin Wang, Dayan Wu, Jingxuan Yu, Sijia Yao, Siyuan Liu, Peng Fu, Zheng Lin, Weiping Wang, Ruqian Shi, Sicheng Zhou, Zhiyong Cao
+**类别**: cs.AI, cs.SE
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.28863v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams
+**作者**: Shahrzad Esmat, Sriram Chakaravarthy, Sanyukta Tuti, Aryan Mistry, Kiran Byadarhaly, Ali Jannesari, Harish Kashyap
+**类别**: cs.SE, cs.LG
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.28801v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### CAUSA: Tracing Uncertainty Requirements to Source Revisions in Multi-Model Architectures
+**作者**: Johannes Mäkelburg, Maribel Acosta
+**类别**: cs.SE, eess.SY
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.28661v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Agentic Data Integration: Towards Understanding Agent-generated Code
+**作者**: Ralph Peeters, Aaron Steiner, Christian Bizer
+**类别**: cs.CL, cs.SE
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.28639v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+### 安全领域 领域
+
+#### Black-Box Parameter Recovery of Multilayer Transformers in FP16: Attack on Pythia-14M
+**作者**: Jiaqi Zheng, Shi Tang, Zirui Chen, Xiaoyang Dong
+**类别**: cs.CR, cs.LG
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.28787v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### UCFX: Effects and Handlers for Universal Composability
+**作者**: Jesse Sigal, Danel Ahman, Pooya Farshim, Dylan Kerr, Markulf Kohlweiss, Sam Lindley, Sabine Oechsner
+**类别**: cs.PL, cs.CR
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.28785v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors
+**作者**: Srivathsa H. Honyal, Pranav M Pawar, Mithun Mukherjee, Raja M
+**类别**: cs.CR, cs.AI
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.28778v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### VLMVaccine: A Defense Against Jailbreak Attacks on Vision-Language Models Preserving Legitimate Functionality and Inference Efficiency
+**作者**: Hongyi Miao, Jun Jia, Wei Sun, Dandan Zhu, Qian Li, Kun Zhu, Linhan Cao, Yingjie Zhou, Yunhao Li, Menghan Hu, Yucheng Zhu, Hua Yang, Zhi Liu, Guangtao Zhai
+**类别**: cs.CR
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.28757v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning
+**作者**: Jingchun Zhang, Zhuoran Ma, Yang Wei, Yilong Yang, Peilin Han, Zhiquan Liu, Zhuo Ma
+**类别**: cs.CR
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.28701v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
