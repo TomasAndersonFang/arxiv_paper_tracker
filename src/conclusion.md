@@ -89283,3 +89283,111 @@ This paper investigates how cost-saving cascades using cheap verifiers lead to s
 
 ---
 
+
+
+## ArXiv论文 - 最近7天 (截至 2026-12-23)
+
+### 软件工程 领域
+
+#### FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation
+**作者**: Zhiyang Chen, Fan Long, Zhendong Su
+**类别**: cs.PL, cs.AI, cs.CR, cs.SE
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37731v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### PurpAgent: Integrating Security Reasoning into Coding Agents
+**作者**: Yifeng Ding, Zhe Wang, Haoyu Zhai, Xinzhuo Li, Xiaona Zhou, Ismini Lourentzou, Lingming Zhang, Gang Wang
+**类别**: cs.CR, cs.CL, cs.LG, cs.SE
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37651v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?
+**作者**: Yuanyi Wang, Xuhuan Li, Pengkai Wang, Yifan Yang, Botao Yang, Xijun Xiang, Congkai Xie, Fangwei Zuo, Guanghao Zhu, Jingwei Shi, Jingyi Li, Pengxiang Li, Qi Zhou, Songmiao Wang, Su Lu, Yanggan Gu, Yuhang Liu, Yuyang Cheng, Zeyu Liu, Zhen Hu, Zhen Li, Zheng Liu, Zhenquan Yao, Zhitian Hou, Jianmin Wu, Hongxia Yang†
+**类别**: cs.SE, cs.AI
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37611v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding
+**作者**: Nicolás E. Díaz Ferreyra, Fatemeh Fard, Mohamed Gamal, Joy Umejiego, Riccardo Scandariato
+**类别**: cs.SE, cs.CR, cs.HC
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37424v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism
+**作者**: Yahya Momtaz, Massimo Brescia, Adriano Ettari
+**类别**: cs.IR, cs.SE
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37218v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+### 安全领域 领域
+
+#### Fast Quantum Algorithms for Collision Finding Require Exponential Memory
+**作者**: Matthew Ding, Fangqi Dong, Qipeng Liu, Kewen Wu, Tzu-Yi Yang, Mark Zhandry
+**类别**: quant-ph, cs.CC, cs.CR
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37740v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation
+**作者**: Zhiyang Chen, Fan Long, Zhendong Su
+**类别**: cs.PL, cs.AI, cs.CR, cs.SE
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37731v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### PurpAgent: Integrating Security Reasoning into Coding Agents
+**作者**: Yifeng Ding, Zhe Wang, Haoyu Zhai, Xinzhuo Li, Xiaona Zhou, Ismini Lourentzou, Lingming Zhang, Gang Wang
+**类别**: cs.CR, cs.CL, cs.LG, cs.SE
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37651v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents
+**作者**: Dimitri Staufer, Meira Gilbert, Mareike Lisker, Hadi Asghari, Bettina Berendt, Kirsten Morehouse
+**类别**: cs.CY, cs.AI, cs.CR, cs.HC
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37647v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### A Security Monitoring and Analysis Architecture for IoT
+**作者**: Bernardo B. Zomer, Avelino F. Zorzo
+**类别**: cs.CR
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37590v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
