@@ -89391,3 +89391,111 @@ This paper investigates how cost-saving cascades using cheap verifiers lead to s
 
 ---
 
+
+
+## ArXiv论文 - 最近7天 (截至 2026-12-24)
+
+### 软件工程 领域
+
+#### WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?
+**作者**: Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, Dingjie Song, Junwen Miao, Tianlin Qu, Xinyang Bai, Yuxuan Wu, Jiarong Liang, Songcheng Cai, Qiulin Shang, Qiqi Lin, Rui-Jie Zhu, Cong Wei, Ruoxi Ning, Ziyang Wu, Yubo Wang, Cheng Luo, Haowen Xue, Yanfu Chen, Yulin Qiu, Liya Zhu, Zonglin Wu, Yipeng Zhu, Xinrui Qin, Xiangchao Chen, Zelin Zhao, Zining Huang, Yueyang Wang, Zehao Jin, Wenlong Deng, Jingyuan Zhang, Mingyang Gao, Jingzhe Ding, Xingwei Qu, Jiajun Shi, Keming Wu, Ziyan Jiang, Weicheng Gu, Xian Wu, Xueguang Ma, Wentao Ma, Yi Lu, Yuyu Zhang, Jimmy Lin, Haodong Duan, Rui Meng, Ge Zhang, Dongfu Jiang, Wenhu Chen, Ping Nie, Shen Yan, Kelsey R. Allen
+**类别**: cs.CL, cs.SE
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39766v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback
+**作者**: Vijayaraghavan Murali, Shubham Ugare, Pengcheng Yin, Satish Chandra
+**类别**: cs.SE, cs.AI
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39703v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival
+**作者**: Prashant Chaudhary
+**类别**: cs.SE
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39680v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions
+**作者**: Nam Huynh, Samiul Mushfik, Egawati Panjei, Sanjana Mudduluru, Jie Cao, Sean Mackay, Sridhar Radhakrishnan, Ze Shi Li
+**类别**: cs.SE, cs.HC
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39567v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows
+**作者**: Nithin Malireddy, Ram Karthik
+**类别**: cs.SE, cs.CR
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39463v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+### 安全领域 领域
+
+#### Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact
+**作者**: Kamrul Hasan
+**类别**: cs.CR, cs.LG
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39747v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer
+**作者**: Talal Ashraf Butt, Muhammad Iqbal
+**类别**: cs.CL, cs.CR, cs.IR
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39682v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Efficient One-Way Private Set Union Secure Against Malicious Senders from Symmetric-Key Techniques
+**作者**: Guowei Ling, Peng Tang, Jingwei Hu, Xiangfu Song, Haiyang Xue, Weidong Qiu
+**类别**: cs.CR
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39540v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows
+**作者**: Nithin Malireddy, Ram Karthik
+**类别**: cs.SE, cs.CR
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39463v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay
+**作者**: Mattia Tamiazzo, Tommaso Danieli, Simone Milani
+**类别**: cs.CR, cs.AI, cs.LG
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39364v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
