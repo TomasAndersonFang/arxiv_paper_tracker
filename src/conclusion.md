@@ -89931,3 +89931,111 @@ This paper investigates how cost-saving cascades using cheap verifiers lead to s
 
 ---
 
+
+
+## ArXiv论文 - 最近7天 (截至 2026-12-29)
+
+### 软件工程 领域
+
+#### Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments
+**作者**: Gopi Balasingam
+**类别**: cs.SE, cs.AI
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45209v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Mostly Stable: On the Health and Evolution of the 28 Year Old R Ecosystem
+**作者**: Florian Sihler, Oliver Gerstl, Thomas Schöller, Julian Schubert, Ben Hermann, Matthias Tichy
+**类别**: cs.SE
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45205v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Do We Need All the Logs? Trace-Guided Pruning for Scalable Microservice Root Cause Analysis
+**作者**: Ying Song, Yuqing Wang, Mika Mäntylä
+**类别**: cs.SE
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45127v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning
+**作者**: Xuning He, Zibin Feng, Qingyuan Shi, Anping Su, Binghuan Wang, Yu Wu, Xue Jiang, Yihong Dong
+**类别**: cs.CL, cs.AI, cs.SE
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45092v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### A Framework for Assessing Agentic Software Development Environments
+**作者**: Alfonso Fuggetta, Damian Andrew Tamburri
+**类别**: cs.SE, cs.AI
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.44951v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+### 安全领域 领域
+
+#### Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking
+**作者**: Abishek Thirunavukkarasu, Quinn Burke, Aruna Jayasena
+**类别**: cs.CR, cs.AR
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45368v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions
+**作者**: Sabrine Ennaji, Daria Smirnova, Maddie Gibbons, Peter Garraghan
+**类别**: cs.CR, cs.AI
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45306v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences
+**作者**: Xinping Lei, Kefan Yu, Jiajun Shi, Enlin Zhu, Yibo Tan, Weiren Guo, Minghao Liu, Yaqian Wang, Hejia Zhao, Yunfeng Shi, Enduo Zhao, Min Hu, Libo Qin, Min Ye, Zixian Wang, Jian Yang, Yu Ke, Xiaoqing Zhang, Jiyan He, Weihao Xuan, Jiaheng Liu, Ge Zhang, Wenhao Huang
+**类别**: cs.AI, cs.CR
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45258v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM
+**作者**: Edwin Kairu, Noah Shumba
+**类别**: cs.CR, cs.AI
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45199v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
+#### What a Compressed Model Reveals About Its Owner's Private Data
+**作者**: Alberto Fernández-Hernández, Cristian Pérez-Corral, Jose I. Mestre, Vicent Navarro Arroyo, Manuel F. Dolz, Enrique S. Quintana-Ortí
+**类别**: cs.CR
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45198v1
+
+**Paper Analysis Error**: Invalid response object from API: '{\n  "error": {\n    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kSQA. You can find your API key at https://platform.openai.com/account/api-keys.",\n    "type": "invalid_request_error",\n    "code": "invalid_api_key",\n    "param": null\n  },\n  "status": 401\n}' (HTTP response code was 401)
+
+---
+
